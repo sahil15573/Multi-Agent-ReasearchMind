@@ -1,4 +1,4 @@
-# 🔬 Multi-Agent-ResearchMind
+# ResearchMind– Multi-Agent AI Research System
 
 An advanced **Multi-Agent AI Research System** built using **LangChain**, **LCEL Runnables**, **Mistral AI**, **Tavily Search**, **BeautifulSoup** and **Streamlit**.
 
