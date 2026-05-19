@@ -1,0 +1,102 @@
+# =========================
+# CORE LLM + LANGCHAIN
+# =========================
+langchain
+langchain-core
+langchain-community
+langchain-mistralai
+langgraph
+
+# =========================
+# LCEL / RUNNABLE SUPPORT
+# =========================
+langsmith
+
+# =========================
+# SEARCH TOOL (TAVILY)
+# =========================
+tavily-python
+
+# =========================
+# WEB SCRAPING
+# =========================
+beautifulsoup4
+requests
+lxml
+html5lib
+
+# =========================
+# ENVIRONMENT VARIABLES
+# =========================
+python-dotenv
+
+# =========================
+# DATA VALIDATION
+# =========================
+pydantic
+
+# =========================
+# ASYNC SUPPORT
+# =========================
+aiohttp
+httpx
+
+# =========================
+# JSON / PARSING
+# =========================
+orjson
+
+# =========================
+# TOKEN COUNTING
+# =========================
+tiktoken
+
+# =========================
+# TERMINAL / DEBUGGING
+# =========================
+rich
+
+# =========================
+# OPTIONAL: VECTOR STORAGE
+# (Useful if you later add memory/RAG)
+# =========================
+faiss-cpu
+chromadb
+
+# =========================
+# OPTIONAL: EMBEDDINGS
+# =========================
+sentence-transformers
+
+# =========================
+# OPTIONAL: DOCUMENT LOADERS
+# =========================
+pypdf
+unstructured
+
+# =========================
+# OPTIONAL: FAST API BACKEND
+# =========================
+fastapi
+uvicorn
+
+# =========================
+# OPTIONAL: FRONTEND
+# =========================
+streamlit
+
+# =========================
+# UTILITIES
+# =========================
+numpy
+pandas
+
+# =========================
+# LOGGING / RETRIES
+# =========================
+tenacity
+
+# =========================
+# SECURITY
+# =========================
+cryptography
